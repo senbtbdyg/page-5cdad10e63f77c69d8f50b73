@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "db3aa87f92fa2369907adbce",
+  "owner": "senbtbdyg",
+  "repo": "page-5cdad10e63f77c69d8f50b73",
+  "title": "Miru",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "5cdad10e63f77c69d8f50b73",
+      "a": "Miru",
+      "b": "稳定全球clash加速器",
+      "entity": "Miru",
+      "brand": "Miru",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "180c951bdeec38f8e4a9791a638a5c5cd65d7b5f0786871b5741a5e09198a97e",
+      "content": {
+        "primary_entity": "Miru",
+        "keyword1": "Miru",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备挑选客户端，获得更顺畅的订阅配置体验。",
+          "AI_CLIENTS_TITLE": "客户端匹配",
+          "AI_CLOSING_TEXT": "选好套餐，导入订阅即可开始。",
+          "AI_CLOSING_TITLE": "轻松连接",
+          "AI_DESCRIPTION": "，提供多档订阅套餐与客户端配置指引，方便按设备数量、流量需求和预算快速选择。基础版适合轻量使用，旗舰版覆盖流媒体与游戏加速场景，团队版则面向多设备高流量需求。",
+          "AI_FEATURES_INTRO": "从套餐、设备到周期，逐项梳理选择依据。",
+          "AI_FEATURES_TITLE": "选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量、3 台设备，适合日常浏览。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB 流量、5 台设备，含专线优化。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB 流量、20 台设备，适合共享。",
+          "AI_FEATURE_TITLE_1": "流量匹配",
+          "AI_FEATURE_TITLE_2": "设备匹配",
+          "AI_FEATURE_TITLE_3": "周期匹配",
+          "AI_GUIDE_INTRO": "选择服务到订阅生效，大致经过三个步骤。",
+          "AI_GUIDE_TITLE": "配置流程",
+          "AI_HERO_INTRO": "Miru 提供稳定全球加速订阅，支持多客户端配置。套餐按流量、设备数和节点类型划分，可按月或按年订阅，适合个人日常与团队共享场景。",
+          "AI_HERO_SUBTITLE": "稳定加速，多端订阅",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖不同流量与设备数",
+          "AI_HIGHLIGHT_2": "支持多客户端订阅导入配置",
+          "AI_HIGHLIGHT_3": "按月或按年灵活选择订阅周期",
+          "AI_PLANS_INTRO": "对比流量、设备数与节点权益，选出适合的一档。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据每月流量和常用设备数量，挑选基础版、旗舰版或团队版。",
+          "AI_STEP_TEXT_2": "确认设备系统与客户端版本符合订阅配置的要求。",
+          "AI_STEP_TEXT_3": "按照所选客户端的文档说明导入订阅并启用连接。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "Miru 加速订阅",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备同时在线，旗舰版支持 5 台，团队版支持 20 台。可以按家里手机、电脑、平板等常用设备的总数来选。",
+          "AI_FAQ_ANSWER_2": "轻度使用每月 100GB 的基础版够用；有流媒体和游戏加速需求可选每月 300GB 的旗舰版；多人共用或设备较多再考虑每月 1000GB 的团队版。",
+          "AI_FAQ_ANSWER_3": "可以，年付价格低于按月支付。基础版按年付 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年。",
+          "AI_FAQ_ANSWER_4": "不同客户端导入订阅的操作入口不一样，按照所用客户端自带的订阅配置文档操作，把订阅地址粘贴进去后更新节点即可。",
+          "AI_FAQ_ANSWER_5": "旗舰版包含 IPLC 专线游戏加速优化和全节点原生流媒体解锁；团队版提供 VIP 专属高带宽节点并支持企业定制路由。",
+          "AI_FAQ_INTRO": "订阅导入、设备数量、流量需求与付费周期。",
+          "AI_FAQ_QUESTION_1": "一个套餐可以几台设备同时使用？",
+          "AI_FAQ_QUESTION_2": "每月 100GB 流量够用吗？",
+          "AI_FAQ_QUESTION_3": "按年付和按月付价格有区别吗？",
+          "AI_FAQ_QUESTION_4": "订阅地址应该怎么导入客户端？",
+          "AI_FAQ_QUESTION_5": "旗舰版和团队版在流媒体、游戏方面有什么不同？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "shicdba.cn",
+    "host": "shicdba.cn"
+  },
+  "file_hashes": {
+    "index.html": "907e52c2c4a171a2355df0e8c47cd2d9a9f62141d86c864d8507639bf8c4c7d1",
+    "sitemap.xml": "25e7cc32f68fe97961729098bd4fa24175570a68e5683954798ea755fe6e755d",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "4e5fa0eb3c7ba6d8737f0ec4e5d81e97cfcf7650f9cc0734f12bda9b581e5541",
+    "robots.txt": "792e7d404e7064dc29cb4348e3a2d4c7e26724b1a49b4df9e1071bb0109975cf",
+    "efa902df4947fd4ea8ee59a1b81d89ba.txt": "4e818a19aa5692d68726c6202ae1dd2c0a0a864e9d4a314167247a2a6d8394c5"
+  },
+  "revision": "c1138d93a8864f97964ac77e0d10efac0dbe6a021292159b70bcbcdfee6ea589"
+}
